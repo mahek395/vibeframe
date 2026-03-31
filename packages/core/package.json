@@ -38,7 +38,7 @@
     }
   },
   "scripts": {
-    "build": "tsc",
+    "build": "node init && tsc",
     "lint": "eslint --ext .ts,.tsx src/",
     "test": "vitest"
   },

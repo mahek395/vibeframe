@@ -19,10 +19,10 @@
     "url": "https://github.com/vericontext/vibeframe/issues"
   },
   "scripts": {
-    "dev": "next dev",
+    "dev": "node init && next dev",
     "prebuild": "cp ../../scripts/install.sh ./public/install.sh",
-    "build": "next build",
-    "start": "next start",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "next lint"
   },
   "dependencies": {

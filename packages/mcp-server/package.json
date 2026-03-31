@@ -12,10 +12,10 @@
     "README.md"
   ],
   "scripts": {
-    "build": "node build.js",
-    "build:types": "tsc --emitDeclarationOnly",
-    "dev": "tsx src/index.ts",
-    "start": "node dist/index.js",
+    "build": "node init && node build.js",
+    "build:types": "node init && tsc --emitDeclarationOnly",
+    "dev": "node init && tsx src/index.ts",
+    "start": "node init && node dist/index.js",
     "lint": "eslint --ext .ts,.tsx src/",
     "test": "vitest",
     "prepublishOnly": "node build.js"
